@@ -1,4 +1,4 @@
-%% Add fieldtrip in path
+%% Adding fieldtrip in path
 %clc
 %clear all
 %restoredefaultpath 
